@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contingency Fee Agreement</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+<p style="float:right;">Rev. 134B0A2</p>
+<p>State of <input type="text" name="state"></p>
+
+<h1>CONTINGENCY FEE AGREEMENT</h1>
+
+<form action="/submit" method="post">
+
+<p>This <b>Contingency Fee Agreement</b> (“Agreement”) is made on this 
+<input type="text" name="date">, 20 <input type="text" name="year">, by and between:</p>
+
+<p><b>Attorney/Law Firm:</b> <input type="text" name="law_firm">, an individual/entity located at 
+<input type="text" name="law_city">, City of <input type="text" name="law_state">,
+hereinafter referred to as the “Attorney” and</p>
+
+<p><b>Client:</b> <input type="text" name="client_name">, an individual/entity located at 
+<input type="text" name="client_city">, City of <input type="text" name="client_state">,
+hereinafter referred to as the “Client.”</p>
+
+<p>WHEREAS in consideration of the legal services to be rendered by the Attorney in connection 
+with the legal matter Client may have, Client employs the said Attorney(s) to pursue claims defined under and assigns to Attorneys as Attorneys’ fee the amounts mentioned in this agreement.</p>
+
+<div class="section">
+<b>1. Legal Matter:</b>
+<input type="text" name="legal_subject"> [Subject/Title of the legal matter]. The Attorney under this agreement is to represent the Client in the matter of Client’s claims arising out of
+<input type="text" name="legal_description"> on <input type="text" name="legal_date">, 20____ (“Legal Matter”).
+</div>
+
+<div class="section">
+<b>2. Fee and Retainer:</b><br><br>
+
+<label><input type="checkbox" name="for_all_settlements"> (For all settlements)</label>
+
+<div class="checkbox-group">
+<p>a. <input type="checkbox" name="option_a"> ___ percent of the gross amount recovered by settlement prior to the filing of a complaint;</p>
+<p>b. <input type="checkbox" name="option_b"> ___ percent of the gross amount recovered by settlement after a complaint is filed but before a trial is commenced;</p>
+<p>c. <input type="checkbox" name="option_c"> ___ percent of the gross amount recovered during or immediately after the first trial, by settlement or otherwise; or</p>
+<p>d. <input type="checkbox" name="option_d"> ___ percent of the gross amount recovered if an appeal or further action is taken after the first trial.</p>
+</div>
+
+<p>(i) Except as provided in the next paragraph, our fees will be payable only out of amounts recovered. If no recovery is obtained, no fees will be payable to us. You will, however, remain liable for all costs incurred on your behalf regardless of recovery under the terms mentioned in this agreement.</p>
+
+<p>(ii) The parties understand that these percentages mentioned in section 2(i–iv) are not set by law and are subject to agreement by the parties.</p>
+
+<p>(iii) The contingency rate percentages shall be applied to the gross recovery amount, which shall include any award of attorneys’ fees.</p>
+</div>
+
+<button type="submit">Submit Agreement</button>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>Admin Dashboard - All Contingency Forms</h2>
+    <table>
+      <tr>
+        <th>ID</th>
+        <th>State</th>
+        <th>Date</th>
+        <th>Year</th>
+        <th>Law Firm</th>
+        <th>Client Name</th>
+        <th>Subject</th>
+        <th>Options</th>
+        <th>All Settlements</th>
+      </tr>
+      {% for e in entries %}
+      <tr>
+        <td>{{ e.id }}</td>
+        <td>{{ e.state }}</td>
+        <td>{{ e.date }}</td>
+        <td>{{ e.year }}</td>
+        <td>{{ e.law_firm }}</td>
+        <td>{{ e.client_name }}</td>
+        <td>{{ e.legal_subject }}</td>
+        <td>
+          {% if e.option_a %}A {% endif %}
+          {% if e.option_b %}B {% endif %}
+          {% if e.option_c %}C {% endif %}
+          {% if e.option_d %}D{% endif %}
+        </td>
+        <td>{{ "✅" if e.for_all_settlements else "❌" }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+  </div>
+</body>
+</html>

@@ -1,0 +1,117 @@
+/* ===== Admin Dashboard Styling ===== */
+
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background-color: #f0f3f8;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  width: 95%;
+  max-width: 1100px;
+  margin: 50px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 30px 40px;
+}
+
+h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+  font-size: 1.8em;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95em;
+  margin-top: 10px;
+}
+
+th {
+  background-color: #1e3a8a;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  padding: 12px 10px;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+}
+
+td {
+  background: #fafafa;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) td {
+  background-color: #f2f6fc;
+}
+
+tr:hover td {
+  background-color: #e8f0fe;
+  transition: 0.3s ease;
+}
+
+th, td {
+  text-align: left;
+}
+
+.status-true {
+  color: green;
+  font-weight: bold;
+}
+
+.status-false {
+  color: #888;
+}
+
+.footer {
+  margin-top: 25px;
+  text-align: center;
+  color: #555;
+}
+
+.footer a {
+  color: #1e3a8a;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive for smaller screens */
+@media screen and (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  th {
+    display: none;
+  }
+
+  td {
+    display: flex;
+    justify-content: space-between;
+    border: none;
+    border-bottom: 1px solid #eee;
+    padding: 10px 5px;
+  }
+
+  td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: #1e3a8a;
+  }
+}
